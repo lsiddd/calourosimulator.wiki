@@ -5,5 +5,5 @@ Função | Responsável/Responsáveis
 Main | 
 MainMenu|
 MainController| 
-SplashScreen|
+SplashScreen|Marcos|
 Assets|
