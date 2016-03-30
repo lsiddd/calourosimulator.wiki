@@ -1,4 +1,3 @@
-#Welcome to the calourosimulator wiki!
 Créditos de Tarefas
 
 Participante | Tarefa Designada
